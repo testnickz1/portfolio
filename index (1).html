@@ -1,0 +1,174 @@
+<!doctype html>
+
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Портфолио — Жусуев Даниель</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      :root { --accent: #0d6efd; }
+      .bio { 
+        background: linear-gradient(180deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02)); 
+        padding: 60px 0;
+      }
+      .avatar {
+        width: 160px; 
+        height: 160px; 
+        object-fit: cover;
+        border-radius: 12px; 
+        border: 6px solid #fff;
+        box-shadow: 0 6px 20px rgba(13,110,253,0.12);
+      }
+      footer { background: #f8fafc; }
+      .sport-badge { font-weight: 600; }
+      .card-custom { border-radius: 16px; }
+    </style>
+  </head>
+  <body>
+
+
+<header class="bio">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-3 text-center text-md-start">
+        <img src="baka.jpg" alt="Жусуев Даниель" class="avatar">
+      </div>
+      <div class="col-md-9">
+        <h1 class="display-6">Жусуев Даниель</h1>
+        <p class="lead mb-1">Студент колледжа <strong>Alatoo</strong> по специальности «Компьютерные системы и комплексы».</p>
+        <p class="text-muted mb-3">Родился 16.10.2008 в Москве. В детстве занимался футболом, затем единоборствами — бокс, ММА, борьба. В 2024 году переехал в Бишкек и поступил в колледж Alatoo.</p>
+        <div class="d-flex gap-2 mt-3">
+          <span class="badge bg-primary sport-badge">Бокс</span>
+          <span class="badge bg-danger sport-badge">ММА</span>
+          <span class="badge bg-warning text-dark sport-badge">Борьба</span>
+          <span class="badge bg-success sport-badge">Футбол</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="py-5">
+  <div class="container">
+
+    <section id="achievements" class="mb-5">
+      <h2 class="text-primary mb-4">Мои достижения</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom shadow-sm p-3">
+            <div class="card-body">
+              <h5 class="card-title">Колледж Alatoo</h5>
+              <p class="card-text text-muted">Поступил и начал обучение по направлению ИТ.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom shadow-sm p-3">
+            <div class="card-body">
+              <h5 class="card-title">Успеваемость</h5>
+              <p class="card-text text-muted">Получил самый высокий средний балл в группе на 1 курсе.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom shadow-sm p-3">
+            <div class="card-body">
+              <h5 class="card-title">Участие в олимпиадах</h5>
+              <p class="card-text text-muted">Победитель олимпиады по английскому языку.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-custom shadow-sm p-3">
+            <div class="card-body">
+              <h5 class="card-title">Киберспортивные достижения</h5>
+              <p class="card-text text-muted">Достиг 4 уровня Faceit в CS2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mb-5">
+      <h2 class="text-primary mb-4">Проекты и участия</h2>
+  
+      <div class="table-responsive shadow-sm card-custom">
+        <table class="table table-hover align-middle mb-0">
+        <thead class="table-primary">
+        <tr>
+          <th scope="col">№</th>
+          <th scope="col">Название проекта</th>
+          <th scope="col">Роль</th>
+          <th scope="col">Описание</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Энергия</td>
+          <td>Волонтёр</td>
+          <td>Помогал в организации мероприятий в Москве.</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>New Generation KG</td>
+          <td>Волонтёр</td>
+          <td>Участвовал в общественных проектах в Бишкеке.</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>IT Sphere</td>
+          <td>Участник</td>
+          <td>Принимал участие в ИТ-мероприятиях и командных проектах.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+ 
+     <section id="contact" class="mb-5"> 
+        <h2 class="text-primary mb-4">Связаться со мной</h2> 
+        <div class="card shadow-sm card-custom"> 
+            <div class="card-body"> 
+                <form>
+                    <p>Цель знакомства</p> 
+                    <select class="form-select form-select-sm mb-3" aria-label=".form-select-sm" placeholder="Цель знакомства">
+                        <option value="1">По работе</option>
+                        <option value="2">По поводу совета</option>
+                        <option value="3">Познакомиться (через маму)</option>
+                    </select> 
+                    <div class="mb-3"> 
+                        <label for="name" class="form-label">Ваше имя</label> 
+                        <input type="text" class="form-control" id="name" placeholder="Введите ваше имя" required> 
+                    </div> 
+                    <div class="mb-3"> 
+                        <label for="email" class="form-label">Email</label> 
+                        <input type="email" class="form-control" id="email" placeholder="example@gmail.com" required> 
+                    </div> <div class="mb-3"> <label for="message" class="form-label">Сообщение</label> 
+                        <textarea class="form-control" id="message" rows="4" placeholder="Напишите сообщение..." required></textarea> 
+                    </div> <button type="submit" class="btn btn-primary">Отправить</button> 
+                </form> 
+            </div> 
+        </div> 
+</section>
+
+  </div>
+</main>
+
+<footer id="contact" class="py-4 border-top">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div class="text-muted">© 2025 Жусуев Даниель</div>
+    <div>
+      <a href="mailto:danielzhusuev2008@gmail.com" class="me-3 text-decoration-none">danielzhusuev2008@gmail.com</a>
+      <a href="https://github.com/testnickz1" target="_blank" class="text-decoration-none">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+```
+
+  </body>
+</html>
